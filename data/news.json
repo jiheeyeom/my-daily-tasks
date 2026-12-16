@@ -1,88 +1,88 @@
 {
-  "generatedAt": "2026-12-16T05:57:08Z",
+  "generatedAt": "2026-12-16T17:14:30Z",
   "feeds": {
     "kr-news-list": [
       {
-        "title": "이 대통령, 19일 마러라고서 트럼프와 정상회담 - 한겨레",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtV3puZzNWMnpWMVAtOEd6WGlmSGtVZ1BQVFZpTlg2OFdER3EwUEl3VlZsMXFyMkt0NDJYcUk5SGh3S2FJcklaV091eUFHNE9jTElRdjh4WjI4YXZOMTd3SFVjdFhZQ3lISXVv?oc=5"
+        "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주 - 한겨레",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
       },
       {
-        "title": "민주 \"시국선언 진정성 안다\"…청년층 달래기 부심 - 연합뉴스TV",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96YTMwWDQ0UkZ2OUxIOVNJb3JOdDVkN1RaNFNpd0gtWHFKUkk2YUI1dGFJVnI2Uzk4aUNwX2dlaFdNakxqTzZkdlFZcWFHMkRIQjRHWlVPSm5sQmRUZEd3cmtXc1NNQ3c?oc=5"
+        "title": "한미 국방장관 \"내년초 SCM서 전작권 전환연도 논의 진전 기대\" - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDVUdXhyeE9XNUJkcU9jMlFob3ZlOXFBTkxiVEZvMTZtX0didWpXSllDMk1ZZkdjalFlVkFBQ0RKaXo1SEg4ejBJWWVXcXg4amJDV05RRDRRNlJEWnF1cjBDZXFpbGlITzF5TUZtY2xqU05adllzSjIwWWV1MzExeHNVWmg0MFFTTFhac0pCNkU3QQ?oc=5"
       },
       {
-        "title": "‘조희대 탄핵 대리인’ 이은애 전 헌법재판관 “소추권 남용 살필 것” - 한겨레",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWGw4R3VOd0MxcnhxNlY5Mk0tOEotaGt5d2VWYjdzaTE4Q0RqRHhhOGhJNUhOemhxWFFhd3VhQmpxa1FPeTBhZUY1SFVNX1pQQlZITDRxOXljRjdQNzk1cmFRanExa3M1X0YtMVBwX2NOQQ?oc=5"
+        "title": "“러트닉 미 상무, 지난해 삼성 지분 15% 요구…이 대통령 격노” - 한겨레",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtbFFGT1pBaDFMTjZVVUVMTkZMaDk3Nk03YU5CbjZnVkxJc1FoZzlQSE51OHp5cDdNS09MUkEybUdNZ2ZfYnZ0M0tzSkt5UnBPdy05ZmVKLWpkU1hqQTFsTE9FVUNVbGtFQlFNRElkYw?oc=5"
       },
       {
-        "title": "‘조희대 탄핵’ 외신설명회 언론 보도에, 노종면 “기사를 그 따위로 쓰냐” - 주간경향",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VSGkyTFhsUEFselpWcEhBdmJ1V0pKU3hMWFk4ejBVZDY1WEVVckJCbGlqLXpMMG94a1NpNTZybFVCUzkySlI0MlJWcENOSy1oZmxvaWsxbl9CM3RDaEE?oc=5"
+        "title": "정부, ‘2차 공공기관 지방이전 계획’ 23일 발표 - KBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MVXktblRQOUxKSWJzZ2hrR2liTzhUZ2JjMzNEOTlWc0ZyNDBybERiYWdwelNEdjBCX2Y4c1VSZ0xFd3YxUHBaUUV2djNpcFk3bVE5dllYZzlpbnc?oc=5"
       },
       {
-        "title": "李 대통령 지지율, 취임 뒤 첫 20%대‥한준호 '부적합' 75.5% - MBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yV2E5bHNHUjFXTkxwZl8wN0QxSGJ5YnhHRmdBYThGc3RUNDh1Sm5qeW1vVFZhY3FtU2VKdFZXY3I3cGNGc1JRSmJQSE1NYkdKTm9Rd043eWxmenNmYnB4MTlfR1VvWWwwbVZDVzFVcVBlNWZoUUo1RU930gF6QVVfeXFMUGZqSE9mdndFWjRYVUlZUlpqUnM2cEt0T2xoNDlGLXd3TEVnblFEWjdJUEhfNkdEZ0M5MjdyV0pINWszRjFRbGFLdk02VWdYSFk1RGtlVHhJd1pVYUZRWHljckY4VTZuOUhfRE0wbHJKY3ZjdFBZcFJfc0E?oc=5"
+        "title": "[날씨] 전국 대부분 강풍에 비‥도로 살얼음 주의 - MBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xeEJmRWE3bng5OGZrbTNTTTgzMC1GeWRydE0tUEZXaE5sN0ppbzM4VFFqRDBRLTRYQUg4dEZacHRVLS1NZWFick0tbk5VOTV5VmRyR1REZWxqLVJvVEpMbFQwaE1xM2w2U1p0TmNvTWFTTlpVTXlJSdIBeEFVX3lxTE5sUWlsR2tQOHhaSjRrNTNTZVJiYTE4aUFYVWtnMGVBdS1jTFQ3VmJzdG9SOWNZQ08tM19ILTNFZkxCVE9oa2JjRWVaWW1QNGEzTVl2SGpiWExkcVh6WGhHSFFuZVE0QVJTM3MwWndSOVhaXzZnUFYzYg?oc=5"
       },
       {
-        "title": "박성준 \"정치인 테러 엄벌해야\"…한동훈엔 \"모습 아쉽다\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HMnFtT21XTXpwVVR0d29OX1Y5U1NTbWtQRGlMNmpzNUR2TzJqWmNtNnh5SzI5RkR6WFpDRDNDSXZHb0Z3dFdMakNweHJUU1VYNU13VlFjbnVGUQ?oc=5"
+        "title": "[단독] 박상용 \"靑, 입맛 맞게 감찰위원 바꾸니 면직 나와 … 관련자들 법적 책임 물을 것\" - 뉴데일리",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWeEFVd3RLRGs1aERVVEdUcjY4b2FWbUoxaHN5Nk9rZWFEUnAtZ1hHdGRzVFVrbEZ4bVVTeXktLWxoZ09VNmxkR29RTUxqdHJzVGZ1b2VrdnVrc1N5UkpidWV5b0toTzMwZHhiV0dqSjdkQ2ppT1ZBLVE5c9IBgAFBVV95cUxPRWhjWDJvN3BVM0pHU2twLTNqMGJqZzhmWXhfRDlOWTRaZGpjZ1pnRnNZUG85V2VmblVpSW1fNjRsNGhob0dJZ3hUc3JhaEJOcF9ONGJhNGc1VVVTeFlhTHNqSU1iaVoxTVRtbzNKT2NLbmg1c0h3VXp1cXd0bXk4Tw?oc=5"
       },
       {
-        "title": "빌라 화재로 2명 심정지 이송…‘담배 피우다 불?’ 입주민 입건 - KBS 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIVU5Gd1JXTXE0SjJyeG5NdEQ4NVd0VGhEd0FrT1BjQTN5cXU4enEwM2hRc0g5OWNRRnoyc2J4Vk81bGtlX1ptbVc1WV9yRENZQ0M2VUZHQjI2ODE0SUMxSDh2TzZ6QQ?oc=5"
+        "title": "사법연수원 법관교수들 \"재판 독립 위협 시도 결코 안 돼‥탄핵소추 유감\" - MBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPWHhlTmJMNjVUb1g4TVBIRm93ZDFhcDFTRjNSbWtBVS1ZNXF3NUx2emtqUU9oQ1UyUWhLY0FpTUNSb1V1UnpjY2VyajlCc2xBWkZzTzZXZUUzV2ZmRUdMM1pkMGd3ejd5OXdoNmtXcXQyZExYcThEc9IBeEFVX3lxTE1EOTljUGFPbjhDNHVQNUN6Q0lKVGo0RGVaOGVvUzFNOE1oTUN0MFlXYzBYNGowU0xEWUs0NEhGSU5nbE12YWdERDd0MkZsQUhxd3VXV3JmcHpja0l0STFObFNhY3dwdzhYeDRDSW5DblpwRkFkNW5OYg?oc=5"
       },
       {
-        "title": "전국엔 겨울비, 강원 산지엔 폭설…낮 최고 6∼14도 포근 - 한겨레",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxRmFKRkFUY1NGbld5bVdfU3BEMnNheVJFY3pRZXVNdEZJckh4Tk9lRXZjWlpjWENvcmxfdTJ6RFBZLV9NX2EtTXRNLVZHTXZhTV9wamFGdW1RUm9lUWF2Tno4akhMWVNCbnIxTkxvS0R1dw?oc=5"
+        "title": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야” - 경향신문",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
       },
       {
-        "title": "핵잠수함·원자력협정 실무 협상 재시동…청 “한-미 정상회담 논의 기대” - 한겨레",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDWFFUbFNmcFg3XzRscHQwZk9PbF90Mnl3T1RmSUhFSDlKX1dqVkxQeENiUXBjcW15cGsydmRkQmpsQ1IydndNYUJORjdSNllPVkEwdXFMek81Ml9CZ2xTWEQ3Q19SMk1ZbHdZ?oc=5"
+        "title": "“20분 걸어 배달”…강남 아파트 ‘오토바이 금지’ 이어 ‘집회도 말라’ - 한겨레",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JS2VhQXpyb0VZRzVKQlotTU9PM1VSTThjQkFTeHNrVVFtanJfUWthUkt4OG52WjJwNlVoTzdPYzZIandPN1Fzd2IyOEhsQ3ktTFZ1cHlVZFBfRzdRLTEyWE9DZk85UzJPYjdPbU1TZG9KQQ?oc=5"
       },
       {
-        "title": "김혜경 여사 명품 논란에 이 대통령 “남대문시장서 산 팔찌” - 한겨레",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0RjhIOEhWX1BGNlcxNkhXSDFoc0FXeThQaDBvU2E2YjVEVzBsQjMwUm9rSjhqWUVuT3k1MjlPS2JITGlCM0U5Tm9tOVcxNjZpS2xTNlVTMjJSVFJ4V2tBMVRZVmUwcm5PQXhv?oc=5"
+        "title": "고려대서 조희대 탄핵 관련 대자보 또 훼손…경찰 고발 하루만 - KBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xd2xtckVRRUhXNVc3Y0pkMlQ3aE5oV3lDdzBNeUJOdjlpQ3VqZ1RfMUhIU25jZlBVMHdUV1k1Z2J3bERkS0F2TUUzbU51Q1d6b3VUNW45NTREZGM?oc=5"
       }
     ],
     "bbc-news-list": [
       {
-        "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
-        "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss"
+        "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+        "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss"
+        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+        "title": "Man who plotted terror attacks jailed for 20 years",
+        "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+        "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
+        "url": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "US immigration agent charged with murder over Alex Pretti shooting",
-        "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+        "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-        "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
+        "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
+        "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Tesco plans grocery deliveries by drone",
-        "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss"
+        "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+        "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
-        "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss"
+        "title": "Landlords who fail to fix properties face fast-track seizure",
+        "url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-        "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
+        "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+        "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Mother of Henry Nowak's killer to be deported on 9 January",
-        "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss"
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
