@@ -1,80 +1,80 @@
 {
-  "generatedAt": "2026-12-26T01:11:34Z",
+  "generatedAt": "2026-12-26T09:59:22Z",
   "feeds": {
     "kr-news-list": [
       {
-        "title": "오늘 최저 기온 영하 15도… 충남·호남·제주엔 큰눈 - 한겨레",
+        "title": "시국선언 참여 대학생 \"曺 탄핵, 비상계엄만큼 헌정질서 위협\" - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjNta1hrTmpfdVUtWkxtSVBVRjNVby1TU2t0X2V5ZTRJMTJtSkpkTXJWaEdLam5FNzNJR1VfclN6LTJwSU03WWRJbkJiOG1vMlV2VEJYWXJLSmlBS2tHNDBKTHNHUjVnNmJXemZmUlZYbXRQMnRfRzZxdEZEenpOQnBTMnpVUQ?oc=5"
+      },
+      {
+        "title": "이 대통령 “국힘, 한은 ‘춘천 이전’ 공약…세종은 왜 반대?” 공개질의 - 한겨레",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WWXlMOXVVY1V0WFFRZllCQnZ3RjdqR3RvY1VkUWdmeERNbk5jT1FwWnE2UGRVSGdFWXVoMTdBbnhqSXJGM2RnZUY2Ync5Sk8zdnNRU1Uzd1NUd244YjNkeFBGc2JLNmFDYjlB?oc=5"
+      },
+      {
+        "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라” - 경향신문",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEtHcnlvbktoYVIyN3lfVHU3WWNPczdrZ2R4c0JFeHM2LXVxcE9CVDZhaUpDX3B6Yzl1bzdCTW9sMGF1eEhLWFViMDktdXhOeVlLbXNhYUJCd9IBX0FVX3lxTE5hNzkyNElZQW9HX3ZHRDhFTjZPbWNBMGhKU2dRd0JGWm1KRHlTX3Npd0xDZUJ5a2JHZFpzMkM3SXFaUGNEazNFRFk4YnVHSENRSm94TmpWME00UF9kbG5Z?oc=5"
+      },
+      {
+        "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+      },
+      {
+        "title": "류근 “전남대생들, 선배·부모·형제 배신”…한동훈 “당신들이야말로 배신자” - 경향신문",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcUZIQjFmSjVpRDlTR3VWNktFQm5rQVhIQnZvUkhPMk1aTTQ2RGFmUEh4QUJyUzk3UElCRGNkNERsc0JwM2tMd3pySE5rTFpNdDd4MWVTUFJEUdIBX0FVX3lxTE1SbW1XbHJ4UTFEQmdLTU56WXFDTkktbUVOTUtpT2NMVGZlaTNIZnR4NUlEV2JHTEEwNV94dGFfTmhSYm5sNmY3bENPbzZVNEhpVXNBTFhjV0hlSWZFaWpj?oc=5"
+      },
+      {
+        "title": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
+      },
+      {
+        "title": "李 \"핵추진잠수함, 독자기술로 건조 가능…이미 절차 시작\" - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41dXp1dlotcXFwY3NoNElaM1A3LUFkWjFUa240ZUVVdFdsQ0xzVklOQzNmcmptVTVXSHhHWE9DcngxNnhqVmo1RjFyVmJ2S2xIVjhZeHVrbEROdw?oc=5"
+      },
+      {
+        "title": "오늘 최저 영하 15도 ‘강추위’…충남·호남·제주엔 ‘큰 눈’ 소식 - 한겨레",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnd2IwQXBmZ2JhY1FaUHI4NWYzMzB0M0JsT3dqdWM2ZGh0d0gxWkQ1azJ1bXNKbVUyRkxmYjlEV3Q4d0FQUGQ0YjlJSEdES3liTllTOWItUk5WYjJHUWRGOXNMeVRSZ3hnTHktcQ?oc=5"
       },
       {
-        "title": "\"진리가 너희를 자유케 하리라\" 연세대 졸업생들, 대법원장 탄핵 규탄 성명 - 조선일보",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3VsRDhUX3lmc0QxX0RrNXJDVW8tNXZwUUJuMHBJWjJvLV9DcklNMVZMNHBPZVNBUGRfelY2cHRTZmFrX09pZFk3TEhxVHFZTTRCcDdSNEszSWg0WVJrTHd3QTkzbl8xeWVURzVPeDBmSjE4aHVMXzRDNWNFSTJmRnFiZkV5LXdxbS01alktQWY?oc=5"
+        "title": "국회, 조희대 업추비 등 의혹 정조준‥24개 항목 사실조회 신청 - MBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tUC1QVzdFVy1uOHNZd2NjaFlib1Y0akxiWTkwRXZ5a3phekhMM0RlSGZRblBKQWZCUFJuQlM0WlVGeGdtdFZ6UlJpektnMzdBNlRnVjZxVTBFaGpacG1GRG5oRHdLRGU1VTEwSDBpb3RTbG5HZUNETHpB0gF6QVVfeXFMT2ZiZDNHOFM3VjlJWHhUcnZzZXhna0RqOUFwdTFCVjczcjN3aWlNd1RGcjB4dGU1UEtFZlVaa3o4VWpNTko1dFBnTENrTUs5ajBIRVZEdE45U2d3YjJTaGRUemtNYlZTSVBoclNmYjhId1ByQ3BSaVpKbnc?oc=5"
       },
       {
-        "title": "曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 조희대 - 동아일보",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyeUY1c0xLOEJzOGN6NEEwZ0U2Y0puc2k3cjBsNWtmT1lRNnRENVpWaFlnWGVwcHV4YVVuU1hVUWVGdXJGb3lzaXpsQl9mdzZ0UjEtR1pFQVJpNWhuMmRpX2ljcFhJU0hmaFViejhBTEhGTDlfMDBN0gFmQVVfeXFMTWdKcFFqcksyTDdaY2xIQUQybmU3V1ZRUXYyay1pajdJckJQNHBJdVJRUzQ2OU5UMEZNU1BEQ1FZc0c0RGw5QWVHT05NWkpTY1dGbDhTOHZDYTdVS1pfYWdsemRvSTN3?oc=5"
-      },
-      {
-        "title": "성탄절 화재로 숨진 장흥 삼남매… 부모 장 보러 간 사이 장애인 가정 참변 - 한국일보",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Td25FbGxNT2Q3YTZhc0VubU1FZWs3Zk5CVFRLUDlUcjdoVTRBZXdSRG5lZVBqdGlHenl5TzI0U0hGVHc0UjVTanNUNEtDQnRzbF90YnNuMDhiejNud3B0Z2I3Z1AxeGVPOG00amN30gFzQVVfeXFMT0tZVkg3WGtwZnRPNTkwN2N2b1oxcVJtcVVtWjNxR0dJMkVFQV9sRkZkWFlDdlhlWlhDU1NkWmc3bEJDY0xIMTRwT09iRURLLWd6dHNzaEVLNHFkYURYNVN6NXZMR01sNEo4Q3hYamNpeFpFNA?oc=5"
-      },
-      {
-        "title": "이 대통령 부부, 성탄절 맞아 명동성당·새문안교회서 미사와 예배···“국민 평안·화합 기원” - 경향신문",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UdW9zbUZyeHk5bFI2MXBWYnAtd3p1eTNNeXk0SWl2RHhvZXFJWDVJam9GTmx2SVp4cmk5UXhPNU9BTVhNYWRCRlh6dmJLWW43TVh5enZsMC1iZ9IBX0FVX3lxTE56djIxZ3c3NVdJWTlCdGZ1cWZaV2dhemhzQzRfWUkxUGxTWFFaNzctRXo3clhvblNFMGE1SVNRZHB2Mm9QMUd3UUVoRTJFdGdld21vYWtsT3YxdTVJWmdN?oc=5"
-      },
-      {
-        "title": "유엔, 올해 신규 대북 인도지원 제재 면제 10건 승인…작년의 '10배' - VOA 한국어 홈페이지",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTVpKcTRWRGoxd2cyb19VeHpYSHhVdXVTQ3dCYWlpaEo2dGpTREJQUjlCbklZWkZfZDl5b3Z2eW5pN0txdElKRng2MDdPV21GckI5eDJieFFEUFhhV0w1cDdpTmhLWUN2Z2N2Rm1XSzd2MVA4T3VaWnBBNEZadEhBQtIBgwFBVV95cUxQeW5LeV9YSWotV0szT3pTSlkzR0NWVS1xSUdKOTlreWQ3LXJ3bTV1cUxtMklFbEF2ZkRJdlJnTTVSb0g2cEpYUFlvcTFHYzZiMlJ6ZFJQeEhCRWtpT1pXaHRTd0o1ZzZnNHIydU51RGJfTFBWUlVHbnpfczJJNEJqcnB3RQ?oc=5"
-      },
-      {
-        "title": "[단독] 조작기소 특검, 수사기록 200만쪽 ‘민간 AI업체’ 넘긴다 / 풀버전 - JTBC",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ySzV4YmVGc0RlTXpCRGpjeDRjMzZLd09yZ0xkdTVjMDF1QW9Pb1FyOEo2N3NOME1wVVRta1VvYUtpU1h5WEV6MllwdUcxaE9na0lnag?oc=5"
-      },
-      {
-        "title": "성탄절 강풍에 제주도 항공편 126편 결항… 여행객들 ‘발 동동’ - 조선일보",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFfQTRuYnpQMFpqdkdIMDk3T2FVWXV2N0M3QlRkZkNyOTVBTTBUdDJ3bVlqdUc3aUZ1dzNOSklUQ3NRalhSc0dUUWF5eV9WWGxVRUFRcUJtVWtSS3lORFVGR0dqS0t0R0NpQWdnTlRRWkF4d1dOQ0VYZUNqVGFiTUVic3ZFR0RveHNmaw?oc=5"
-      },
-      {
-        "title": "민주 “한은 노조, 지키려는 게 독립성인가 소재지인가”…세종 이전 반대 비판 - 한겨레",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QOTRyTnRkN2FFQTBMUkh5ODNDZlp3eUpuX3VlUGJRZzRvTWJFb3p1TnRDMnBiRzlaX01hdzJsZ3JLNldLRi1QUkotNV9JNEpocTVOUFluc1lsMnRVOXBhN1VrX3BhVnBSMjJ3ZHJjeEN0QlVh?oc=5"
-      },
-      {
-        "title": "호남, 성탄 폭설…이 시각 상황은? - KBS 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4Ui0yOURfZ0xUVk5EalJCemZGZVkwYklOUjNtelpMZzhRZ081VTV5SnhGVFRRdld6QVRaU3h4cTA0V1hzNUstU1U0ZjBad1lDYkMyN0Q2elFOeFJ6U1JpMUJZb1p3Zw?oc=5"
+        "title": "크리스마스 선물 사왔는데… 세 남매는 화마에 떠났다 - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTzZ4dS1jVHlmbExEVTUzMG9NYTBWdVF4Slhybm1RTzdmVXFzZUlqMndHOTJaMjl4TW41aGhEalVNaC1LSHBORmg3bURSdGgxbDlXLV9wU0N0aEVHa3lTaWZKenZlV1VDMENpTFJzR09zMVpqWkpNTUpTOFFXUlNSQmdrSF82a0MtaGIxMEI5WnY?oc=5"
       }
     ],
     "bbc-news-list": [
       {
-        "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-        "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Watch: The King's Christmas message in full",
-        "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
         "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Strictly Come Dancing crowns its Christmas champions",
-        "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
+        "title": "Unlicensed betting sponsors to be banned from Premier League",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Harry Potter fans and critics give their verdicts on new TV show",
-        "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
+        "title": "Bruce Willis' wife calls for US dementia registry",
+        "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-        "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+        "title": "Man arrested on suspicion of Christmas Day murder",
+        "url": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
-        "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss"
+        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Watch: Thousands gather on beaches for Christmas Day swims",
+        "url": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
         "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Harry Potter fans and critics give their verdicts on new TV show",
+        "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
